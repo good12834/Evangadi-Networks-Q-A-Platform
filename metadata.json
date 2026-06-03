@@ -1,0 +1,6 @@
+{
+  "name": "Evangadi Networks Q&A Platform",
+  "description": "An interactive Q&A platform for Evangadi student cohorts to ask coding questions, post solutions, and share knowledge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
